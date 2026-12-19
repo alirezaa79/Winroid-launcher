@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">WinDeck</string>
+    <string name="pin_shortcut_title">Add Shortcut to Desktop</string>
+    <string name="pin_shortcut_confirm">Pin to Desktop</string>
+    <string name="pin_shortcut_cancel">Cancel</string>
+    <string name="start_menu_label">Start</string>
+    <string name="search_placeholder">Type here to search apps, files, and shortcuts</string>
+    <string name="task_view_label">Task View</string>
+    <string name="quick_settings_label">Quick Settings</string>
+    <string name="freeform_mode_hint">Enable "Enable freeform windows" in Android Developer Options for native floating third-party apps.</string>
+</resources>

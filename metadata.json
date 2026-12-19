@@ -1,0 +1,6 @@
+{
+  "name": "WinDeck",
+  "description": "Windows 11 & 10 hybrid Android tablet launcher with floating multi-window desktop apps, Freeform app launching, and emulator shortcut pinning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
